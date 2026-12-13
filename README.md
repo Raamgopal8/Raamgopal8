@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @Raamgopal8
-- 🌱 I’m Tech Enthu ...
+- 👋 Hi, I’m Raamgopal S
+- 🌱 I’m Product Designer and Developer 
 - 📫 reach me via github.com
 
 <!---
