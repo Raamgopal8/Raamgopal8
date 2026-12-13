@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Raamgopal S
-- 🌱 I’m Product Designer and Developer 
+- 🌱 I’m Aspiring Product Designer and Developer 
 - 📫 reach me via github.com
 
 <!---
